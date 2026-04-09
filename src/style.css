@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-dark text-slate-300 antialiased font-sans overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(212, 175, 55, 0.03), transparent 35%),
+      radial-gradient(circle at 85% 30%, rgba(229, 228, 226, 0.02), transparent 35%);
+  }
+
+  /* Custom scrollbar for webkit */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-cyber-dark;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-cyber-border hover:bg-cyber-accent/50 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-cyber-panel/90 backdrop-blur-xl border border-cyber-border rounded-xl shadow-2xl;
+  }
+  
+  .glow-border {
+    @apply relative before:absolute before:inset-0 before:p-[1px] before:bg-gradient-to-r before:from-cyber-accent/30 before:to-transparent before:-z-10 before:rounded-xl;
+  }
+
+  .glow-text {
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+  }
+
+  .glow-text-purple {
+    text-shadow: 0 0 15px rgba(229, 228, 226, 0.3);
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:text-cyber-purple hover:bg-white/5 transition-all duration-500;
+  }
+  .nav-item.active {
+    @apply text-cyber-accent bg-cyber-accent/5 shadow-[inset_2px_0_0_0_rgba(212,175,55,1)];
+  }
+
+  .btn-cyber {
+    @apply px-4 py-2 rounded-lg bg-cyber-accent/10 text-cyber-accent border border-cyber-accent/30 hover:bg-cyber-accent hover:text-black transition-all duration-300 shadow-[0_0_15px_rgba(212,175,55,0.05)] hover:shadow-[0_0_20px_rgba(212,175,55,0.2)];
+  }
+}
+
+/* Animations */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.4s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.slide-up-enter-from,
+.slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(15px);
+}
