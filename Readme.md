@@ -2,6 +2,10 @@
 
 一个基于 Vue 3 + Vite 构建的纯前端静态单机版工作台，专为 AI 短剧创作者设计。它采用了极致奢华的暗金科技风 (Luxury Dark Gold Theme) UI，提供多项目管理、资产可视化画廊、分镜剧本库和进度追踪等核心功能，帮助导演和创作者更高效地管理 AI 短剧的生产全流程。
 
+## 短剧、漫剧创作爱好者vx群分享
+
+<img src="./public/vxcode.jpg">
+
 ## ✨ 核心特性
 
 - 📁 **多项目无缝切换**：通过纯静态 JS 配置文件驱动，支持在左侧导航栏一键切换不同短剧项目（如：天眼赌石、赛博短剧等），页面数据即时响应。
@@ -36,7 +40,7 @@ src/
 ├── data/                    # 核心静态数据管理目录
 │   ├── current-project.js   # 记录当前工作台激活的项目文件夹名称
 │   └── projects/            # 存放多个短剧项目配置的目录
-│       ├── {项目名A}/       
+│       ├── {项目名A}/
 │       │   ├── config.js    # 项目基础配置 (如预计总集数 expectedEpisodes)
 │       │   ├── characters.js# 图片资产配置 (角色卡、换装卡、场景卡)
 │       │   └── storyboards/ # 分集剧本库 (每一集一个 JS 文件)
@@ -92,6 +96,7 @@ pnpm run build
 ## 🎨 UI 风格设计规范
 
 项目抛弃了常见的极简白或纯赛博朋克风，采用独具质感的 **Luxury Dark Gold Theme**：
+
 - 背景：纯黑 `#000000`
 - 主题色/点缀：奢华暗金 `#D4AF37`
 - 文本与高亮：铂金白 `#E5E4E2`
@@ -99,4 +104,5 @@ pnpm run build
 - 交互：全页面平滑淡入/上浮动效。
 
 ---
-*Developed by Trae AI Agent.*
+
+_Developed by Trae AI Agent._
